@@ -1,0 +1,161 @@
+{
+  "champion": "version 1",
+  "candidate": "version 2",
+  "reference_loans": 3652,
+  "reference_from": "2026-08-01",
+  "auc": {
+    "champion": 0.7735299848979392,
+    "candidate": 0.7747555850702413,
+    "diff": 0.0012256001723021104,
+    "low": -0.004087940886459115,
+    "high": 0.007004520691992394,
+    "share_positive": 0.6775
+  },
+  "bad_rate_at_approval": {
+    "champion": 0.05842081241442264,
+    "candidate": 0.05979005020538567
+  },
+  "swap_set": [
+    {
+      "segment": "approved by both",
+      "loans": 2071,
+      "bad_rate": 0.057
+    },
+    {
+      "segment": "swap in",
+      "loans": 120,
+      "bad_rate": 0.1083
+    },
+    {
+      "segment": "swap out",
+      "loans": 120,
+      "bad_rate": 0.0833
+    },
+    {
+      "segment": "declined by both",
+      "loans": 1341,
+      "bad_rate": 0.2632
+    }
+  ],
+  "band_migration": {
+    "0": {
+      "0": 173,
+      "1": 73,
+      "2": 6,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "1": {
+      "0": 10,
+      "1": 73,
+      "2": 76,
+      "3": 3,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "2": {
+      "0": 0,
+      "1": 20,
+      "2": 125,
+      "3": 66,
+      "4": 9,
+      "5": 1,
+      "6": 0
+    },
+    "3": {
+      "0": 0,
+      "1": 0,
+      "2": 57,
+      "3": 87,
+      "4": 78,
+      "5": 3,
+      "6": 0
+    },
+    "4": {
+      "0": 0,
+      "1": 0,
+      "2": 6,
+      "3": 73,
+      "4": 286,
+      "5": 157,
+      "6": 0
+    },
+    "5": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 82,
+      "5": 802,
+      "6": 332
+    },
+    "6": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 25,
+      "6": 1027
+    }
+  },
+  "checks": [
+    {
+      "check": "rank ordering: AUC gain, 95% lower bound",
+      "value": -0.0041,
+      "rule": ">= -0.005",
+      "ok": true,
+      "severity": "block"
+    },
+    {
+      "check": "calibration: expected calibration error",
+      "value": 0.008,
+      "rule": "<= 0.03",
+      "ok": true,
+      "severity": "block"
+    },
+    {
+      "check": "fairness: adverse impact ratio",
+      "value": 0.8714,
+      "rule": ">= 0.8",
+      "ok": true,
+      "severity": "block"
+    },
+    {
+      "check": "fairness: change in adverse impact ratio",
+      "value": -0.0252,
+      "rule": ">= -0.02",
+      "ok": false,
+      "severity": "block"
+    },
+    {
+      "check": "score bands out of order",
+      "value": 0.0,
+      "rule": "<= 0",
+      "ok": true,
+      "severity": "block"
+    },
+    {
+      "check": "members whose score moves two bands or more",
+      "value": 0.0082,
+      "rule": "<= 0.1",
+      "ok": true,
+      "severity": "warn"
+    },
+    {
+      "check": "score distribution shift seen by lenders (PSI over bands)",
+      "value": 0.046,
+      "rule": "<= 0.25",
+      "ok": true,
+      "severity": "warn"
+    }
+  ],
+  "blocked_by": [
+    "fairness: change in adverse impact ratio"
+  ],
+  "warnings": [],
+  "may_ship": false
+}

@@ -1,0 +1,521 @@
+{
+  "change_date": "2026-10-20",
+  "first_alert": {
+    "uncategorised dollars up 3 points": {
+      "week_starting": "2026-10-19",
+      "days_after_change": -1
+    },
+    "advance_apps_60d PSI >= 0.10 (warn)": {
+      "week_starting": "2026-12-07",
+      "days_after_change": 48
+    },
+    "advance_apps_60d PSI >= 0.25 (alert)": {
+      "week_starting": "2026-12-14",
+      "days_after_change": 55
+    },
+    "score PSI >= 0.10": null,
+    "early read: late rate 1.2x reference (2-week average)": {
+      "week_starting": "2026-11-16",
+      "days_after_change": 27
+    }
+  },
+  "weekly_uncategorised_share": [
+    {
+      "week": "2026-09-07",
+      "uncategorised_dollar_share": 0.0,
+      "uncategorised_row_share": 0.0,
+      "rows": 59322
+    },
+    {
+      "week": "2026-09-14",
+      "uncategorised_dollar_share": 0.0,
+      "uncategorised_row_share": 0.0,
+      "rows": 58827
+    },
+    {
+      "week": "2026-09-21",
+      "uncategorised_dollar_share": 0.0,
+      "uncategorised_row_share": 0.0,
+      "rows": 54094
+    },
+    {
+      "week": "2026-09-28",
+      "uncategorised_dollar_share": 0.0,
+      "uncategorised_row_share": 0.0,
+      "rows": 52774
+    },
+    {
+      "week": "2026-10-05",
+      "uncategorised_dollar_share": 0.0,
+      "uncategorised_row_share": 0.0,
+      "rows": 49965
+    },
+    {
+      "week": "2026-10-12",
+      "uncategorised_dollar_share": 0.0,
+      "uncategorised_row_share": 0.0,
+      "rows": 47076
+    },
+    {
+      "week": "2026-10-19",
+      "uncategorised_dollar_share": 0.0488,
+      "uncategorised_row_share": 0.0381,
+      "rows": 42982
+    },
+    {
+      "week": "2026-10-26",
+      "uncategorised_dollar_share": 0.0435,
+      "uncategorised_row_share": 0.0496,
+      "rows": 38422
+    },
+    {
+      "week": "2026-11-02",
+      "uncategorised_dollar_share": 0.0412,
+      "uncategorised_row_share": 0.0433,
+      "rows": 36374
+    },
+    {
+      "week": "2026-11-09",
+      "uncategorised_dollar_share": 0.0529,
+      "uncategorised_row_share": 0.0456,
+      "rows": 33819
+    },
+    {
+      "week": "2026-11-16",
+      "uncategorised_dollar_share": 0.0544,
+      "uncategorised_row_share": 0.0407,
+      "rows": 28590
+    },
+    {
+      "week": "2026-11-23",
+      "uncategorised_dollar_share": 0.0554,
+      "uncategorised_row_share": 0.0436,
+      "rows": 23580
+    },
+    {
+      "week": "2026-11-30",
+      "uncategorised_dollar_share": 0.0353,
+      "uncategorised_row_share": 0.0459,
+      "rows": 21623
+    },
+    {
+      "week": "2026-12-07",
+      "uncategorised_dollar_share": 0.0564,
+      "uncategorised_row_share": 0.0419,
+      "rows": 16280
+    },
+    {
+      "week": "2026-12-14",
+      "uncategorised_dollar_share": 0.065,
+      "uncategorised_row_share": 0.0668,
+      "rows": 3965
+    }
+  ],
+  "weekly_advance_apps": [
+    {
+      "week": "2026-09-07",
+      "mean": 0.4154,
+      "psi": 0.0003,
+      "status": "ok"
+    },
+    {
+      "week": "2026-09-14",
+      "mean": 0.381,
+      "psi": 0.0013,
+      "status": "ok"
+    },
+    {
+      "week": "2026-09-21",
+      "mean": 0.4022,
+      "psi": 0.0001,
+      "status": "ok"
+    },
+    {
+      "week": "2026-09-28",
+      "mean": 0.4434,
+      "psi": 0.0031,
+      "status": "ok"
+    },
+    {
+      "week": "2026-10-05",
+      "mean": 0.345,
+      "psi": 0.0119,
+      "status": "ok"
+    },
+    {
+      "week": "2026-10-12",
+      "mean": 0.4068,
+      "psi": 0.0031,
+      "status": "ok"
+    },
+    {
+      "week": "2026-10-19",
+      "mean": 0.3964,
+      "psi": 0.0008,
+      "status": "ok"
+    },
+    {
+      "week": "2026-10-26",
+      "mean": 0.3885,
+      "psi": 0.0063,
+      "status": "ok"
+    },
+    {
+      "week": "2026-11-02",
+      "mean": 0.3708,
+      "psi": 0.0087,
+      "status": "ok"
+    },
+    {
+      "week": "2026-11-09",
+      "mean": 0.3986,
+      "psi": 0.0016,
+      "status": "ok"
+    },
+    {
+      "week": "2026-11-16",
+      "mean": 0.3309,
+      "psi": 0.0159,
+      "status": "ok"
+    },
+    {
+      "week": "2026-11-23",
+      "mean": 0.3235,
+      "psi": 0.0138,
+      "status": "ok"
+    },
+    {
+      "week": "2026-11-30",
+      "mean": 0.287,
+      "psi": 0.0335,
+      "status": "ok"
+    },
+    {
+      "week": "2026-12-07",
+      "mean": 0.224,
+      "psi": 0.1074,
+      "status": "warn"
+    },
+    {
+      "week": "2026-12-14",
+      "mean": 0.137,
+      "psi": 0.7774,
+      "status": "alert"
+    }
+  ],
+  "weekly_score": [
+    {
+      "week": "2026-09-07",
+      "requests": 520,
+      "mean_score": 81.85,
+      "psi": 0.0202,
+      "share_at_or_above_80": 0.6885
+    },
+    {
+      "week": "2026-09-14",
+      "requests": 525,
+      "mean_score": 80.0495,
+      "psi": 0.0325,
+      "share_at_or_above_80": 0.6781
+    },
+    {
+      "week": "2026-09-21",
+      "requests": 537,
+      "mean_score": 81.203,
+      "psi": 0.0022,
+      "share_at_or_above_80": 0.6853
+    },
+    {
+      "week": "2026-09-28",
+      "requests": 512,
+      "mean_score": 80.1504,
+      "psi": 0.0316,
+      "share_at_or_above_80": 0.6641
+    },
+    {
+      "week": "2026-10-05",
+      "requests": 545,
+      "mean_score": 81.5156,
+      "psi": 0.0094,
+      "share_at_or_above_80": 0.7046
+    },
+    {
+      "week": "2026-10-12",
+      "requests": 531,
+      "mean_score": 80.2072,
+      "psi": 0.0207,
+      "share_at_or_above_80": 0.646
+    },
+    {
+      "week": "2026-10-19",
+      "requests": 550,
+      "mean_score": 81.7655,
+      "psi": 0.0133,
+      "share_at_or_above_80": 0.6891
+    },
+    {
+      "week": "2026-10-26",
+      "requests": 538,
+      "mean_score": 81.8959,
+      "psi": 0.018,
+      "share_at_or_above_80": 0.7063
+    },
+    {
+      "week": "2026-11-02",
+      "requests": 534,
+      "mean_score": 81.6423,
+      "psi": 0.0079,
+      "share_at_or_above_80": 0.6929
+    },
+    {
+      "week": "2026-11-09",
+      "requests": 582,
+      "mean_score": 82.299,
+      "psi": 0.0379,
+      "share_at_or_above_80": 0.6873
+    },
+    {
+      "week": "2026-11-16",
+      "requests": 544,
+      "mean_score": 82.5478,
+      "psi": 0.0155,
+      "share_at_or_above_80": 0.6912
+    },
+    {
+      "week": "2026-11-23",
+      "requests": 612,
+      "mean_score": 83.2157,
+      "psi": 0.0209,
+      "share_at_or_above_80": 0.7075
+    },
+    {
+      "week": "2026-11-30",
+      "requests": 554,
+      "mean_score": 83.2383,
+      "psi": 0.0154,
+      "share_at_or_above_80": 0.7202
+    },
+    {
+      "week": "2026-12-07",
+      "requests": 567,
+      "mean_score": 84.3757,
+      "psi": 0.0462,
+      "share_at_or_above_80": 0.7478
+    },
+    {
+      "week": "2026-12-14",
+      "requests": 73,
+      "mean_score": 82.8904,
+      "psi": 0.0398,
+      "share_at_or_above_80": 0.7397
+    }
+  ],
+  "damage": {
+    "requests_after_change": 4484,
+    "advance_app_users_after_change": 1214,
+    "mean_score_gain_for_users_from_3_weeks_in": 8.89076723016905,
+    "mean_score_change_for_non_users": 0.0,
+    "users_pushed_to_80_or_above": 126,
+    "true_bad_rate_of_those_pushed_up": 0.30952380952380953,
+    "true_bad_rate_at_80_or_above_normally": 0.11907894736842105,
+    "auc_all_requests_from_3_weeks_in": {
+      "inputs intact": 0.8126679071255848,
+      "inputs broken": 0.7991746905089409,
+      "fallback model without the fragile inputs": 0.805673551127639,
+      "after the rule fix": 0.8126679071255848
+    }
+  },
+  "fix": {
+    "rules_only_restores_every_input": false,
+    "rules_plus_alias_restores_every_input": true,
+    "members_double_counted_by_rules_only_fix": 976
+  },
+  "early_read_reference_late_rate": 0.22353642823161352,
+  "matured_performance": [
+    {
+      "period": "2026-06",
+      "loans": 993,
+      "auc": 0.7736,
+      "predicted": 0.1209,
+      "observed": 0.1339,
+      "observed_over_predicted": 1.1081,
+      "status": "ok"
+    },
+    {
+      "period": "2026-07",
+      "loans": 1079,
+      "auc": 0.7476,
+      "predicted": 0.1299,
+      "observed": 0.1409,
+      "observed_over_predicted": 1.0847,
+      "status": "ok"
+    },
+    {
+      "period": "2026-08",
+      "loans": 1167,
+      "auc": 0.7988,
+      "predicted": 0.1255,
+      "observed": 0.138,
+      "observed_over_predicted": 1.0991,
+      "status": "ok"
+    },
+    {
+      "period": "2026-09",
+      "loans": 1214,
+      "auc": 0.7436,
+      "predicted": 0.1181,
+      "observed": 0.117,
+      "observed_over_predicted": 0.9902,
+      "status": "ok"
+    },
+    {
+      "period": "2026-10",
+      "loans": 1167,
+      "auc": 0.7716,
+      "predicted": 0.1224,
+      "observed": 0.1508,
+      "observed_over_predicted": 1.2325,
+      "status": "alert"
+    }
+  ],
+  "early_read": [
+    {
+      "week_due": "2026-07-06",
+      "loans": 194,
+      "late_rate": 0.2113,
+      "ratio_to_reference": NaN
+    },
+    {
+      "week_due": "2026-07-13",
+      "loans": 236,
+      "late_rate": 0.2373,
+      "ratio_to_reference": 1.0035
+    },
+    {
+      "week_due": "2026-07-20",
+      "loans": 219,
+      "late_rate": 0.1963,
+      "ratio_to_reference": 0.9699
+    },
+    {
+      "week_due": "2026-07-27",
+      "loans": 279,
+      "late_rate": 0.2581,
+      "ratio_to_reference": 1.0164
+    },
+    {
+      "week_due": "2026-08-03",
+      "loans": 249,
+      "late_rate": 0.2169,
+      "ratio_to_reference": 1.0623
+    },
+    {
+      "week_due": "2026-08-10",
+      "loans": 253,
+      "late_rate": 0.2213,
+      "ratio_to_reference": 0.9802
+    },
+    {
+      "week_due": "2026-08-17",
+      "loans": 249,
+      "late_rate": 0.2369,
+      "ratio_to_reference": 1.0251
+    },
+    {
+      "week_due": "2026-08-24",
+      "loans": 257,
+      "late_rate": 0.2685,
+      "ratio_to_reference": 1.1305
+    },
+    {
+      "week_due": "2026-08-31",
+      "loans": 314,
+      "late_rate": 0.2389,
+      "ratio_to_reference": 1.1348
+    },
+    {
+      "week_due": "2026-09-07",
+      "loans": 214,
+      "late_rate": 0.2664,
+      "ratio_to_reference": 1.13
+    },
+    {
+      "week_due": "2026-09-14",
+      "loans": 275,
+      "late_rate": 0.1782,
+      "ratio_to_reference": 0.9943
+    },
+    {
+      "week_due": "2026-09-21",
+      "loans": 232,
+      "late_rate": 0.1897,
+      "ratio_to_reference": 0.8228
+    },
+    {
+      "week_due": "2026-09-28",
+      "loans": 349,
+      "late_rate": 0.1862,
+      "ratio_to_reference": 0.8408
+    },
+    {
+      "week_due": "2026-10-05",
+      "loans": 263,
+      "late_rate": 0.2586,
+      "ratio_to_reference": 0.9949
+    },
+    {
+      "week_due": "2026-10-12",
+      "loans": 298,
+      "late_rate": 0.2349,
+      "ratio_to_reference": 1.1037
+    },
+    {
+      "week_due": "2026-10-19",
+      "loans": 263,
+      "late_rate": 0.2205,
+      "ratio_to_reference": 1.0187
+    },
+    {
+      "week_due": "2026-10-26",
+      "loans": 297,
+      "late_rate": 0.2458,
+      "ratio_to_reference": 1.0431
+    },
+    {
+      "week_due": "2026-11-02",
+      "loans": 334,
+      "late_rate": 0.2425,
+      "ratio_to_reference": 1.0922
+    },
+    {
+      "week_due": "2026-11-09",
+      "loans": 313,
+      "late_rate": 0.2812,
+      "ratio_to_reference": 1.1713
+    },
+    {
+      "week_due": "2026-11-16",
+      "loans": 249,
+      "late_rate": 0.2731,
+      "ratio_to_reference": 1.2397
+    },
+    {
+      "week_due": "2026-11-23",
+      "loans": 283,
+      "late_rate": 0.3004,
+      "ratio_to_reference": 1.2827
+    },
+    {
+      "week_due": "2026-11-30",
+      "loans": 361,
+      "late_rate": 0.2188,
+      "ratio_to_reference": 1.1613
+    },
+    {
+      "week_due": "2026-12-07",
+      "loans": 227,
+      "late_rate": 0.2599,
+      "ratio_to_reference": 1.0709
+    }
+  ]
+}

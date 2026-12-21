@@ -1,0 +1,11 @@
+data/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+mlruns/
+mlruns.db
+mlartifacts/
+*.joblib
+shadow_log.jsonl

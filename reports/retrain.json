@@ -1,0 +1,96 @@
+{
+  "by_month": [
+    {
+      "month": "2026-06",
+      "loans": 993,
+      "observed": 0.1339,
+      "newest_labelled_request": "2026-04-25",
+      "labels_known": 6244,
+      "early_signal_odds_ratio": 0.9959,
+      "auc|static": 0.7714,
+      "ratio|static": 1.1038,
+      "auc|recalibrated": 0.7736,
+      "ratio|recalibrated": 1.073,
+      "auc|recalibrated early": 0.7714,
+      "ratio|recalibrated early": 1.107,
+      "auc|retrained": 0.7664,
+      "ratio|retrained": 1.1515
+    },
+    {
+      "month": "2026-07",
+      "loans": 1079,
+      "observed": 0.1409,
+      "newest_labelled_request": "2026-05-25",
+      "labels_known": 7114,
+      "early_signal_odds_ratio": 1.0311,
+      "auc|static": 0.7469,
+      "ratio|static": 1.0622,
+      "auc|recalibrated": 0.7476,
+      "ratio|recalibrated": 1.0874,
+      "auc|recalibrated early": 0.7469,
+      "ratio|recalibrated early": 1.04,
+      "auc|retrained": 0.7404,
+      "ratio|retrained": 1.0946
+    },
+    {
+      "month": "2026-08",
+      "loans": 1167,
+      "observed": 0.138,
+      "newest_labelled_request": "2026-06-25",
+      "labels_known": 8140,
+      "early_signal_odds_ratio": 1.0872,
+      "auc|static": 0.796,
+      "ratio|static": 1.0857,
+      "auc|recalibrated": 0.7988,
+      "ratio|recalibrated": 1.0526,
+      "auc|recalibrated early": 0.796,
+      "ratio|recalibrated early": 1.0239,
+      "auc|retrained": 0.7906,
+      "ratio|retrained": 1.0549
+    },
+    {
+      "month": "2026-09",
+      "loans": 1214,
+      "observed": 0.117,
+      "newest_labelled_request": "2026-07-26",
+      "labels_known": 9186,
+      "early_signal_odds_ratio": 1.1,
+      "auc|static": 0.741,
+      "ratio|static": 0.9812,
+      "auc|recalibrated": 0.7436,
+      "ratio|recalibrated": 0.9104,
+      "auc|recalibrated early": 0.741,
+      "ratio|recalibrated early": 0.9159,
+      "auc|retrained": 0.7438,
+      "ratio|retrained": 0.9059
+    },
+    {
+      "month": "2026-10",
+      "loans": 1167,
+      "observed": 0.1508,
+      "newest_labelled_request": "2026-08-25",
+      "labels_known": 10316,
+      "early_signal_odds_ratio": 0.958,
+      "auc|static": 0.767,
+      "ratio|static": 1.2171,
+      "auc|recalibrated": 0.7731,
+      "ratio|recalibrated": 1.1217,
+      "auc|recalibrated early": 0.767,
+      "ratio|recalibrated early": 1.2557,
+      "auc|retrained": 0.7742,
+      "ratio|retrained": 1.1231
+    }
+  ],
+  "mean_auc": {
+    "static": 0.764468373764218,
+    "recalibrated": 0.7673538478517322,
+    "recalibrated early": 0.764468373764218,
+    "retrained": 0.7631116260012789
+  },
+  "mean_abs_calibration_gap": {
+    "static": 0.09750611689672792,
+    "recalibrated": 0.08486140660202408,
+    "recalibrated early": 0.10214533452537031,
+    "retrained": 0.10365134727228564
+  }
+}
